@@ -1,0 +1,5 @@
+features,group,n_patients,n_cells,identity_accuracy,chance,times_chance
+ImageNet features (no leukemia training),HEM patients only,26,3389,0.45,0.038,11.7
+ImageNet features (no leukemia training),ALL patients only,47,7272,0.457,0.021,21.5
+Trained ConvNeXt (fold-2 model),HEM patients only,26,3389,0.537,0.038,14.0
+Trained ConvNeXt (fold-2 model),ALL patients only,47,7272,0.547,0.021,25.7

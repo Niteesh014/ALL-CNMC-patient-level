@@ -1,0 +1,10 @@
+run,seed,val_AUROC
+basic_augmentation,0,0.8712389597426093
+no_class_weights,0,0.8125471615435119
+no_gradual_unfreeze,0,0.8123837672195338
+no_label_smoothing,0,0.8121787816130882
+efficientnet_b0,0,0.807866471187639
+full,0,0.8070004812705543
+no_weighted_sampler,0,0.8024360236951477
+no_imbalance_handling,0,0.8016643568650869
+resnet50,0,0.7669319224976159

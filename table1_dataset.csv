@@ -1,0 +1,5 @@
+split,images,ALL_imgs,HEM_imgs,subjects,ALL_subj,HEM_subj
+fold_0,3527,2397,1130,28,19,9
+fold_1,3581,2418,1163,14,11,3
+fold_2,3553,2457,1096,31,17,14
+test (prelim),1867,1219,648,28,13,15
